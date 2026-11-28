@@ -1,6 +1,6 @@
 # Amenable groups with nearly exponential sofic profile, and quantum channels that need nearly linear memory
 
-Seth Douglas and Nidhal Mghirbi — November 2026, version 1.3.0.
+Seth Douglas and Nidhal Mghirbi — November 2026, version 1.3.1.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23050302.svg)](https://doi.org/10.5281/zenodo.23050302)
 
@@ -24,12 +24,12 @@ The software, Lean sources and machine-readable relation lists are additionally 
 the **MIT License**, at your option; see [RIGHTS.md](RIGHTS.md) for the scope.
 
 Please cite Seth Douglas and Nidhal Mghirbi, *Amenable groups with nearly exponential sofic profile, and quantum
-channels that need nearly linear memory* (2026), version 1.3.0,
+channels that need nearly linear memory* (2026), version 1.3.1,
 [doi:10.5281/zenodo.23050302](https://doi.org/10.5281/zenodo.23050302) (all versions). [CITATION.cff](CITATION.cff) provides
 machine-readable citation metadata. Tagged releases archive the corresponding manuscript and verification scripts
 together.
 
-The v1.3.0 archive is [doi:10.5281/zenodo.24023055](https://doi.org/10.5281/zenodo.24023055); the v1.2.0 archive is [doi:10.5281/zenodo.23875973](https://doi.org/10.5281/zenodo.23875973).
+The v1.3.1 archive DOI is recorded here once Zenodo mints it. The v1.3.0 archive is [doi:10.5281/zenodo.24023055](https://doi.org/10.5281/zenodo.24023055); the v1.2.0 archive is [doi:10.5281/zenodo.23875973](https://doi.org/10.5281/zenodo.23875973).
 The DOI above is the all-versions DOI, which identifies the evolving work. The v1.1.2 archive is
 [doi:10.5281/zenodo.23111927](https://doi.org/10.5281/zenodo.23111927), the v1.1.1 archive is
 [doi:10.5281/zenodo.23108312](https://doi.org/10.5281/zenodo.23108312), the v1.1.0 archive is
